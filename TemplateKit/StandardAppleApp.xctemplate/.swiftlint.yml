@@ -1,0 +1,20 @@
+included:
+  - .
+
+excluded:
+  - .build
+  - DerivedData
+  - build
+
+line_length:
+  warning: 140
+  error: 180
+
+type_name:
+  min_length: 3
+
+identifier_name:
+  min_length: 2
+
+trailing_whitespace:
+  ignores_empty_lines: true
